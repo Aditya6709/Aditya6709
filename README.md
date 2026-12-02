@@ -1,17 +1,8 @@
-## 👋 Hi, I'm Aditya Gautam!
+### Hi, I'm Aditya
 
-I'm an **Electronics and Communication Engineering (ECE)** undergraduate with a passion for **Full Stack Development**. I enjoy solving real-world problems by building intelligent systems, blending innovation with engineering principles.
+I'm a Data Engineer focused on real-time event streaming, distributed ETL pipelines, and containerized data systems.
 
----
-
-
-
----
-
-## 📫 Let's Connect!
-- **Email:** adityagautam0601@gmail.com
-- **Linkdin:** https://www.linkedin.com/in/aditya-gautam-65419b299/
-
-  
-Feel free to explore my repositories to see what I'm up to! Let's collaborate and build something amazing together. 🚀
-
+- **Current focus:** Building low-latency streaming and surge/ETL pipelines with Apache Kafka, PySpark, MySQL, Redis, and Docker Compose.
+- **Certification:** AWS Certified Data Engineer – Associate.
+- **Core stack:** Python, SQL, Apache Spark, PySpark, Apache Kafka, Hadoop, AWS, FastAPI, Docker, Linux.
+- **AI & LLM work:** Building Retrieval-Augmented Generation (RAG) and LLM applications using LangChain, LangGraph, Pinecone, and the Gemini API, alongside full-stack web apps with Next.js, TypeScript, and MongoDB.
